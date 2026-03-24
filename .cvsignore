@@ -1,0 +1,16 @@
+LSM
+Makefile
+Makefile.in
+config.cache
+config.h
+config.h.in
+config.log
+config.status
+configure
+git-*.tar.gz
+git.spec
+stamp-h*
+texput.log
+version.h
+autom4te*.cache
+autoheader.out

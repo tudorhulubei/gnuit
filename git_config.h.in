@@ -1,0 +1,413 @@
+/* git_config.h.in.  Generated from configure.ac by autoheader.  */
+
+
+/*
+ * Copyright (C) 1993-2006 Free Software Foundation.
+ * $Id: configure.ac.in,v 1.1 2006/09/24 18:18:42 tudor Exp $
+ */
+
+#ifndef _GIT_git_config_H
+#define _GIT_git_config_H
+
+
+#include "git_package.h"
+    
+
+/* Define if you have a broken sys/filesys.h header file. */
+#undef BROKEN_SYS_FILSYS_H
+
+/* Define if you have the Unix 64bit I/O API. */
+#undef HAVE_64BIT_IO
+
+/* Define if you have BSD compatible terminal interface. */
+#undef HAVE_BSD_TTY
+
+/* Define to 1 if you have the <dirent.h> header file, and it defines `DIR'.
+   */
+#undef HAVE_DIRENT_H
+
+/* Define to 1 if you have the <dlfcn.h> header file. */
+#undef HAVE_DLFCN_H
+
+/* Define if you have a dumb C compiler (e.g. B.O.S.). */
+#undef HAVE_DUMB_CC
+
+/* Define to 1 if you have the <fcntl.h> header file. */
+#undef HAVE_FCNTL_H
+
+/* Define to 1 if you have the <float.h> header file. */
+#undef HAVE_FLOAT_H
+
+/* Define if the compiler used is GNU CC. */
+#undef HAVE_GCC
+
+/* Define to 1 if you have the `getcwd' function. */
+#undef HAVE_GETCWD
+
+/* Define to 1 if you have the `gettimeofday' function. */
+#undef HAVE_GETTIMEOFDAY
+
+/* Define to 1 if you have the <inttypes.h> header file. */
+#undef HAVE_INTTYPES_H
+
+/* Define to 1 if you have the `sun' library (-lsun). */
+#undef HAVE_LIBSUN
+
+/* Define if you have a termcap library. */
+#undef HAVE_LIBTERMCAP
+
+/* Define if you have a terminfo library. */
+#undef HAVE_LIBTERMINFO
+
+/* Define to 1 if you have the `ucb' library (-lucb). */
+#undef HAVE_LIBUCB
+
+/* Define to 1 if you have the <limits.h> header file. */
+#undef HAVE_LIMITS_H
+
+/* Define if your system Linux. */
+#undef HAVE_LINUX
+
+/* Define to 1 if you support file names longer than 14 characters. */
+#undef HAVE_LONG_FILE_NAMES
+
+/* Define to 1 if you have the `lstat' function. */
+#undef HAVE_LSTAT
+
+/* Define to 1 if you have the <math.h> header file. */
+#undef HAVE_MATH_H
+
+/* Define to 1 if you have the `memmove' function. */
+#undef HAVE_MEMMOVE
+
+/* Define to 1 if you have the <memory.h> header file. */
+#undef HAVE_MEMORY_H
+
+/* Define to 1 if you have the <ndir.h> header file, and it defines `DIR'. */
+#undef HAVE_NDIR_H
+
+/* Define if you have POSIX compatible terminal interface. */
+#undef HAVE_POSIX_TTY
+
+/* Define to 1 if you have the `putenv' function. */
+#undef HAVE_PUTENV
+
+/* Define to 1 if you have the `readlink' function. */
+#undef HAVE_READLINK
+
+/* Define to 1 if you have the `rename' function. */
+#undef HAVE_RENAME
+
+/* Define to 1 if you have the `setenv' function. */
+#undef HAVE_SETENV
+
+/* Define to 1 if you have the `sigaction' function. */
+#undef HAVE_SIGACTION
+
+/* Define to 1 if you have the `statvfs' function. */
+#undef HAVE_STATVFS
+
+/* Define to 1 if you have the <stddef.h> header file. */
+#undef HAVE_STDDEF_H
+
+/* Define to 1 if you have the <stdexcept> header file. */
+#undef HAVE_STDEXCEPT
+
+/* Define to 1 if you have the <stdint.h> header file. */
+#undef HAVE_STDINT_H
+
+/* Define to 1 if you have the <stdlib.h> header file. */
+#undef HAVE_STDLIB_H
+
+/* Define to 1 if you have the `strcasecmp' function. */
+#undef HAVE_STRCASECMP
+
+/* Define to 1 if you have the `strerror' function. */
+#undef HAVE_STRERROR
+
+/* Define to 1 if you have the <strings.h> header file. */
+#undef HAVE_STRINGS_H
+
+/* Define to 1 if you have the <string.h> header file. */
+#undef HAVE_STRING_H
+
+/* Define to 1 if you have the `strncasecmp' function. */
+#undef HAVE_STRNCASECMP
+
+/* Define to 1 if you have the `strstr' function. */
+#undef HAVE_STRSTR
+
+/* Define to 1 if you have the `strtod' function. */
+#undef HAVE_STRTOD
+
+/* Define to 1 if you have the `strtoul' function. */
+#undef HAVE_STRTOUL
+
+/* Define if you have System V compatible terminal interface. */
+#undef HAVE_SYSTEMV_TTY
+
+/* Define to 1 if you have the <sys/dir.h> header file, and it defines `DIR'.
+   */
+#undef HAVE_SYS_DIR_H
+
+/* Define to 1 if you have the <sys/dustat.h> header file. */
+#undef HAVE_SYS_DUSTAT_H
+
+/* Define to 1 if you have the <sys/filsys.h> header file. */
+#undef HAVE_SYS_FILSYS_H
+
+/* Define to 1 if you have the <sys/mount.h> header file. */
+#undef HAVE_SYS_MOUNT_H
+
+/* Define to 1 if you have the <sys/ndir.h> header file, and it defines `DIR'.
+   */
+#undef HAVE_SYS_NDIR_H
+
+/* Define to 1 if you have the <sys/param.h> header file. */
+#undef HAVE_SYS_PARAM_H
+
+/* Define to 1 if you have the <sys/sioctl.h> header file. */
+#undef HAVE_SYS_SIOCTL_H
+
+/* Define to 1 if you have the <sys/statfs.h> header file. */
+#undef HAVE_SYS_STATFS_H
+
+/* Define to 1 if you have the <sys/statvfs.h> header file. */
+#undef HAVE_SYS_STATVFS_H
+
+/* Define to 1 if you have the <sys/stat.h> header file. */
+#undef HAVE_SYS_STAT_H
+
+/* Define to 1 if you have the <sys/time.h> header file. */
+#undef HAVE_SYS_TIME_H
+
+/* Define to 1 if you have the <sys/types.h> header file. */
+#undef HAVE_SYS_TYPES_H
+
+/* Define to 1 if you have the <sys/vfs.h> header file. */
+#undef HAVE_SYS_VFS_H
+
+/* Define to 1 if you have <sys/wait.h> that is POSIX.1 compatible. */
+#undef HAVE_SYS_WAIT_H
+
+/* Define to 1 if you have the <unistd.h> header file. */
+#undef HAVE_UNISTD_H
+
+/* Define if you have the utsname system call. */
+#undef HAVE_UTSNAME
+
+/* Define to 1 if you have the <values.h> header file. */
+#undef HAVE_VALUES_H
+
+/* Define if you have the TIOCGWINSZ ioctl system call. */
+#undef HAVE_WINSZ
+
+/* Define if you want to disable various consistency checkings. */
+#undef NDEBUG
+
+/* Name of package */
+#undef PACKAGE
+
+/* Define to the address where bug reports for this package should be sent. */
+#undef PACKAGE_BUGREPORT
+
+/* Define to the full name of this package. */
+#undef PACKAGE_NAME
+
+/* Define to the full name and version of this package. */
+#undef PACKAGE_STRING
+
+/* Define to the one symbol short name of this package. */
+#undef PACKAGE_TARNAME
+
+/* Define to the version of this package. */
+#undef PACKAGE_VERSION
+
+/* Define as the return type of signal handlers (`int' or `void'). */
+#undef RETSIGTYPE
+
+/* Define to 1 if the `S_IS*' macros in <sys/stat.h> do not work properly. */
+#undef STAT_MACROS_BROKEN
+
+/* Define if you have two-argument statfs with statfs.bsize member (AIX,
+   4.3BSD). */
+#undef STAT_STATFS2_BSIZE
+
+/* Define if you have two-argument statfs with statfs.fsize member (4.4BSD and
+   NetBSD). */
+#undef STAT_STATFS2_FSIZE
+
+/* Define if you have two-argument statfs with struct fs_data (Ultrix). */
+#undef STAT_STATFS2_FS_DATA
+
+/* Define if you have 3-argument statfs function (DEC OSF/1). */
+#undef STAT_STATFS3_OSF1
+
+/* Define if you have four-argument statfs (AIX-3.2.5, SVR3). */
+#undef STAT_STATFS4
+
+/* Define if you have the statvfs system call. */
+#undef STAT_STATVFS
+
+/* Define to 1 if you have the ANSI C header files. */
+#undef STDC_HEADERS
+
+/* Define to 1 if you can safely include both <sys/time.h> and <time.h>. */
+#undef TIME_WITH_SYS_TIME
+
+/* Version number of package */
+#undef VERSION
+
+/* Define to 1 if your processor stores words with the most significant byte
+   first (like Motorola and SPARC, unlike Intel and VAX). */
+#undef WORDS_BIGENDIAN
+
+/* Define to 1 if on AIX 3.
+   System headers sometimes define this.
+   We just want to avoid a redefinition error message.  */
+#ifndef _ALL_SOURCE
+# undef _ALL_SOURCE
+#endif
+
+/* Define to 1 if on MINIX. */
+#undef _MINIX
+
+/* Define to 2 if the system does not provide POSIX.1 features except with
+   this defined. */
+#undef _POSIX_1_SOURCE
+
+/* Define to 1 if you need to in order for `stat' and other things to work. */
+#undef _POSIX_SOURCE
+
+/* Define to empty if `const' does not conform to ANSI C. */
+#undef const
+
+/* Define to `int' if <sys/types.h> doesn't define. */
+#undef gid_t
+
+/* Define to `int' if <sys/types.h> does not define. */
+#undef mode_t
+
+/* Define to `long int' if <sys/types.h> does not define. */
+#undef off_t
+
+/* Define to `int' if <sys/types.h> does not define. */
+#undef pid_t
+
+/* Define to `unsigned int' if <sys/types.h> does not define. */
+#undef size_t
+
+/* Define to `int' if <sys/types.h> doesn't define. */
+#undef uid_t
+
+
+
+/* Define to activate GNU extensions.  */
+#ifndef _GNU_SOURCE
+#define _GNU_SOURCE
+#endif
+
+/* Define to get MT-safe behavior on many Unices.  */
+#ifndef _REENTRANT
+#define _REENTRANT
+#endif
+
+/* Define to get MT_SAFE behavior on AIX.  */
+#ifndef _THREAD_SAFE
+#define _THREAD_SAFE
+#endif
+
+/* Define to get 64bit I/O support.  */
+#ifndef _LARGEFILE64_SOURCE
+#define _LARGEFILE64_SOURCE
+#endif
+
+
+#ifndef HAVE_64BIT_IO
+#define off64_t off_t
+#define open64 open
+#define lseek64 lseek
+#endif
+
+/* See the file PROBLEMS for details on this.  */
+#ifdef HAVE_LINUX
+#undef HAVE_LSTAT
+#define HAVE_LSTAT 1
+#endif
+
+/* Support for O_BINARY, required for CYGWIN.  */
+#ifndef O_BINARY
+#define O_BINARY 0
+#endif
+
+
+#ifdef _WIN32
+
+#ifndef longlong
+#define longlong __int64
+#endif /* longlong */
+
+#ifndef ulonglong
+#define ulonglong unsigned __int64
+#endif /* ulonglong */
+
+#ifndef LLN
+#define LLN(x) x##I64
+#endif
+
+#ifndef ULLN
+#define ULLN(x) x##UI64
+#endif
+
+#else /* !_WIN32 */
+
+#ifndef longlong
+#define longlong long long
+#endif /* longlong */
+
+#ifndef ulonglong
+#define ulonglong unsigned long long
+#endif /* ulonglong */
+
+#ifndef LLN
+#define LLN(x) x##LL
+#endif
+
+#ifndef ULLN
+#define ULLN(x) x##ULL
+#endif
+
+#endif /* !_WIN32 */
+
+
+#define LONGLONG_MAX LLN(9223372036854775807)
+#define LONGLONG_MIN (-LONGLONG_MAX - 1)
+#define ULONGLONG_MAX ULLN(18446744073709551615)
+#define ULONGLONG_MIN ULLN(0)
+
+
+/*
+ * These are some preprocessor symbols that can be used to
+ * differentiate among various systems and compilers:
+ *
+ *   Apple Mac OS X: __APPLE__
+ *   Linux: linux
+ *   Sun Solaris: sun
+ *   HP-UX: hpux
+ *   AIX: _AIX
+ *   Microsoft Windows: _WIN32
+ *   Cygwin: __CYGWIN__
+ *   GNU C Compiler: __GNUC__
+ *   GNU C++ Compiler: __GNUG__
+ *   Intel C Compiler: __ICC
+ *   Microsoft Visual C++: _MSC_VER
+ */
+
+#ifdef _AIX
+#include <pthreads.h>
+#endif
+
+#include <sys/types.h>
+
+#endif /* _GIT_git_config_H */
+

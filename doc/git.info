@@ -1,0 +1,163 @@
+This is git.info, produced by makeinfo version 4.0 from git.texinfo.
+
+START-INFO-DIR-ENTRY
+* GIT: (git).         GNU Interactive Tools
+END-INFO-DIR-ENTRY
+
+   GIT: A set of interactive tools, by Tudor Hulubei and Andrei Pitis.
+
+   This file documents the GNU Interactive Tools package.
+
+   Copyright (C) 1993-1998 Free Software Foundation, Inc.
+
+   Permission is granted to make and distribute verbatim copies of this
+manual provided the copyright notice and this permission notice are
+preserved on all copies.
+
+   Permission is granted to copy and distribute modified versions of
+this manual under the conditions for verbatim copying, provided that the
+entire resulting derived work is distributed under the terms of a
+permission notice identical to this one.
+
+   Permission is granted to copy and distribute translations of this
+manual into another language, under the above conditions for modified
+versions, except that this permission notice may be stated in a
+translation approved by the Foundation.
+
+
+Indirect:
+git.info-1: 1005
+git.info-2: 50754
+git.info-3: 92758
+
+Tag Table:
+(Indirect)
+Node: Top1005
+Node: Introduction1877
+Node: Distrib3188
+Node: Description4861
+Node: git5707
+Node: Conventions8220
+Node: Command line10098
+Node: Modes11181
+Node: Sorting13415
+Node: Moving14661
+Node: Selecting16221
+Node: Isearch17595
+Node: Input Line18685
+Node: Inserting Text19773
+Node: Moving Point20659
+Node: Erasing21220
+Node: Case Changes22447
+Node: History22856
+Node: Setting Mark23572
+Node: Yanking23883
+Node: Selecting Files24136
+Node: Files25038
+Node: Copying Files26688
+Node: Moving Files27032
+Node: Creating Files27397
+Node: Deleting Files27741
+Node: Linking Files28063
+Node: Renaming Files28688
+Node: Splitting Files29247
+Node: Packing Files29727
+Node: Inode31271
+Node: Editing Files32895
+Node: Viewing Files33595
+Node: Compressing Files33956
+Node: Encoding Files35307
+Node: Encrypting Files36206
+Node: Comparing Files36473
+Node: Spell Checking Files37111
+Node: Printing Files37346
+Node: Wiping Files37785
+Node: Searching Files38099
+Node: Archive Files38610
+Node: RPM Packages40392
+Node: File Types41738
+Node: MSDOS Files41934
+Node: Actions43961
+Node: Directories44869
+Node: Creating Dirs45616
+Node: Copying Dirs45870
+Node: Deleting Dirs46326
+Node: Moving Dirs46739
+Node: Renaming Dirs47192
+Node: Comparing Dirs47609
+Node: Dirs Usage48808
+Node: Changing Dirs49061
+Node: Dirs History49711
+Node: Hot Keys50754
+Node: Compiling51342
+Node: Mail51720
+Node: Shell52837
+Node: Grep53106
+Node: Locking53511
+Node: Refreshing53889
+Node: Reseting54605
+Node: Mounting54835
+Node: Sysinfo57877
+Node: Environment59104
+Node: Processes59489
+Node: Sync61552
+Node: Documentation61784
+Node: Exit62253
+Node: gitps62452
+Node: gitview63457
+Node: gitkeys64299
+Node: gitwipe64675
+Node: gitmount65393
+Node: gitaction66147
+Node: gitunpack67955
+Node: gitrgrep68360
+Node: Customization68846
+Node: Environment Variables69139
+Node: Configuration Files70186
+Node: Key Sequences72982
+Node: Setup74300
+Node: git Sections75233
+Node: GIT-Setup75657
+Node: GIT-Color77744
+Node: GIT-Monochrome78085
+Node: GIT-Keys78460
+Node: key-sequence79340
+Node: command-name79963
+Node: formatted-command80689
+Node: %s81998
+Node: %f82508
+Node: %d82736
+Node: %l82964
+Node: %t83198
+Node: %z83414
+Node: %a83626
+Node: %m83822
+Node: %g84007
+Node: %o84193
+Node: %p84379
+Node: %b84565
+Node: %i84761
+Node: %?84967
+Node: new-dir85439
+Node: save-screen85846
+Node: pause86525
+Node: hide86839
+Node: GIT-FTI87698
+Node: gitps Sections88261
+Node: GITPS-Setup88639
+Node: GITPS-Color88864
+Node: GITPS-Monochrome89216
+Node: GITPS-Keys89605
+Node: gitview Sections89717
+Node: GITVIEW-Setup90086
+Node: GITVIEW-Color90321
+Node: GITVIEW-Monochrome90687
+Node: GITVIEW-Keys91090
+Node: Limitations91208
+Node: Bugs92504
+Node: Key Index92758
+Node: Command Index106203
+Node: Variable Index119179
+Node: Concept Index120437
+
+End Tag Table

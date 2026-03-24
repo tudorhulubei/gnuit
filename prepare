@@ -1,0 +1,43 @@
+#! /bin/sh
+
+# Prepare a freshly checked out copy of the CVS tree for compilation.
+
+set -e
+
+AMFLAGS=
+
+if [ "$1" = "-a" ]; then
+  # Download the GNU Portablity Library.
+  pushd .
+  cd "${TMPDIR}"
+  rm -rf gnulib
+  git clone git://git.savannah.gnu.org/gnulib.git
+  popd
+
+  # Update the gnulib files used by GNUIT.
+  "${TMPDIR}/gnulib/gnulib-tool"\
+      --import\
+      fnmatch fnmatch-gnu fsusage human idcache mbsstr mkstemp\
+      nanosleep putenv readlink rename strcase strcasestr utime xalloc
+  # "${TMPDIR}/gnulib/gnulib-tool" --update
+
+  # patch -p0 < lib-Makefile.am.patch
+
+  # Tell automake to install some required files.
+  AMFLAGS="--add-missing --force-missing --copy"
+fi
+
+cp .gitignore .gitignore.gnulib-backup
+rm -rf autom4te.cache config.cache
+autoreconf -fvi
+# Ignore libtoolize if not available (e.g. on Mac OS X, where automake uses a
+# pre-installed version installed under the name "glibtoolize").
+if $(type libtoolize /dev/null 2>&1); then
+  libtoolize --automake --copy --force
+fi
+autoheader
+aclocal -I m4
+automake --foreign --add-missing ${AMFLAGS}
+autoconf
+rm -rf autom4te.cache config.cache
+mv .gitignore.gnulib-backup .gitignore
